@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List a Pet - Home4Paws</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar glass scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-paw"></i> Home<span>4</span>Paws
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pets.html">Browse Pets</a></li>
+        <li><a href="ngo.html">NGO Partners</a></li>
+        <li><a href="sell.html" class="active">List a Pet</a></li>
+        <li><a href="login.html" class="btn btn-primary" style="color:white;">Login</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sell Page Content -->
+  <div class="container fade-in">
+    <div class="card form-card glass">
+      <h2 style="text-align: center; margin-bottom: 10px; font-size: 2rem;">List a Pet</h2>
+      <p style="text-align: center; color: var(--light-text); margin-bottom: 30px;">Help your pet find their forever home.</p>
+
+      <form action="#" method="POST">
+        <!-- Image Upload -->
+        <div class="form-group" style="text-align: center;">
+          <label style="display: block; margin-bottom: 15px;">Upload Pet Images</label>
+          <div style="border: 2px dashed var(--glass-border); padding: 40px; border-radius: var(--radius); cursor: pointer; background: rgba(0,0,0,0.02);">
+            <i class="fas fa-cloud-upload-alt" style="font-size: 3rem; color: var(--primary); margin-bottom: 10px;"></i>
+            <p style="color: var(--light-text);">Drag & drop images here or click to browse</p>
+          </div>
+        </div>
+
+        <!-- Pet Details -->
+        <h4 style="margin: 30px 0 15px; border-bottom: 1px solid var(--glass-border); padding-bottom: 10px;">Pet Information</h4>
+        
+        <div class="form-group">
+          <label for="pet-name">Pet Name</label>
+          <input type="text" id="pet-name" class="form-control" placeholder="e.g. Sheru">
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+          <div class="form-group">
+            <label for="pet-type">Type</label>
+            <select id="pet-type" class="form-control">
+              <option>Dog</option>
+              <option>Cat</option>
+              <option>Bird</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pet-breed">Breed</label>
+            <input type="text" id="pet-breed" class="form-control" placeholder="e.g. Golden Retriever">
+          </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px;">
+          <div class="form-group">
+            <label for="pet-age">Age</label>
+            <input type="text" id="pet-age" class="form-control" placeholder="e.g. 2 Years">
+          </div>
+          <div class="form-group">
+            <label for="pet-gender">Gender</label>
+            <select id="pet-gender" class="form-control">
+              <option>Male</option>
+              <option>Female</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="pet-price">Price (₹)</label>
+            <input type="text" id="pet-price" class="form-control" placeholder="0 for Free">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Medical & History</label>
+          <div style="display: flex; gap: 20px; margin-top: 10px;">
+            <label style="display: flex; align-items: center; gap: 8px; font-weight: normal; cursor: pointer;">
+              <input type="checkbox" style="accent-color: var(--primary);"> Vaccinated
+            </label>
+            <label style="display: flex; align-items: center; gap: 8px; font-weight: normal; cursor: pointer;">
+              <input type="checkbox" style="accent-color: var(--primary);"> Neutered/Spayed
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="pet-desc">Description</label>
+          <textarea id="pet-desc" class="form-control" rows="4" placeholder="Tell us about the pet's personality, habits, and why they need a new home..."></textarea>
+        </div>
+
+        <!-- Contact Details -->
+        <h4 style="margin: 30px 0 15px; border-bottom: 1px solid var(--glass-border); padding-bottom: 10px;">Your Contact Details</h4>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+          <div class="form-group">
+            <label for="owner-name">Full Name / NGO Name</label>
+            <input type="text" id="owner-name" class="form-control" placeholder="John Doe">
+          </div>
+          <div class="form-group">
+            <label for="owner-phone">Phone Number</label>
+            <input type="tel" id="owner-phone" class="form-control" placeholder="+91 98765 43210">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="owner-location">Location (City, State)</label>
+          <input type="text" id="owner-location" class="form-control" placeholder="e.g. Mumbai, MH">
+        </div>
+
+        <button type="button" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; margin-top: 20px;">Submit Listing</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <i class="fas fa-paw"></i> Home<span>4</span>Paws
+          </a>
+          <p style="color: var(--light-text); margin-bottom: 20px;">Your trusted platform for pet adoption and responsible pet marketplace. Find your forever friend today.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pets.html">Browse Pets</a></li>
+            <li><a href="ngo.html">NGO Partners</a></li>
+            <li><a href="sell.html">List a Pet</a></li>
+            <li><a href="login.html">Login/Register</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-envelope" style="color: var(--primary); margin-right: 10px;"></i> support@home4paws.com</li>
+            <li><i class="fas fa-phone" style="color: var(--primary); margin-right: 10px;"></i> +91 98765 43210</li>
+            <li><i class="fas fa-map-marker-alt" style="color: var(--primary); margin-right: 10px;"></i> 123 Pet Street, Mumbai 400001</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p style="color: var(--light-text); margin-bottom: 15px; font-size: 0.9rem;">Subscribe to get updates on new pets and NGO events.</p>
+          <div style="display: flex; gap: 10px;">
+            <input type="email" placeholder="Email Address" style="padding: 10px; border-radius: 8px; border: 1px solid var(--glass-border); background: var(--bg-color); color: var(--dark-text); flex: 1; outline: none;">
+            <button class="btn btn-primary" style="padding: 10px 15px;"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Home4Paws. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

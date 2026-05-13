@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sheru Details - Home4Paws</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar glass scrolled">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-paw"></i> Home<span>4</span>Paws
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pets.html" class="active">Browse Pets</a></li>
+        <li><a href="ngo.html">NGO Partners</a></li>
+        <li><a href="sell.html">List a Pet</a></li>
+        <li><a href="login.html" class="btn btn-primary" style="color:white;">Login</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Pet Details Content -->
+  <div class="container details-container" style="padding-bottom: 80px;">
+    
+    <div class="details-grid">
+      <!-- Image Gallery -->
+      <div class="fade-in">
+        <div class="gallery-main" style="position: relative;">
+          <img id="main-pet-image" src="https://images.unsplash.com/photo-1517849845537-4d257902454a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sheru" style="border-radius: var(--radius); transition: opacity 0.3s ease;">
+          <span class="pet-tag" style="top: 20px; left: 20px; font-size: 1rem; padding: 8px 15px;">NGO Adoption</span>
+        </div>
+        <div class="gallery-thumbs">
+          <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Sheru Thumb 1" class="active" style="border-radius: 10px;">
+          <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Sheru Thumb 2" style="border-radius: 10px;">
+          <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Sheru Thumb 3" style="border-radius: 10px;">
+        </div>
+      </div>
+
+      <!-- Pet Info -->
+      <div class="fade-in">
+        <div class="details-header">
+          <div>
+            <h1 style="font-size: 2.5rem; margin-bottom: 5px;">Sheru</h1>
+            <p style="color: var(--light-text); font-size: 1.2rem;">Golden Retriever</p>
+          </div>
+          <button class="fav-btn" style="position: relative; top: 0; right: 0; box-shadow: var(--shadow);"><i class="far fa-heart"></i></button>
+        </div>
+
+        <div class="details-tags">
+          <span class="tag"><i class="fas fa-mars"></i> Male</span>
+          <span class="tag"><i class="fas fa-clock"></i> 2 Years Old</span>
+          <span class="tag"><i class="fas fa-weight"></i> 25 kg</span>
+          <span class="tag" style="background: rgba(46, 213, 115, 0.1); color: #2ed573;"><i class="fas fa-check-circle"></i> Vaccinated</span>
+        </div>
+
+        <h3 style="margin-top: 30px; margin-bottom: 10px;">About Sheru</h3>
+        <p style="color: var(--light-text); line-height: 1.8;">Sheru is a very friendly and energetic Golden Retriever. He loves to play fetch and go for long walks in the park. He is well-trained, great with kids, and gets along perfectly with other pets. Sheru is looking for a loving family who can give him plenty of attention and cuddle time.</p>
+
+        <h4 style="margin-top: 20px; margin-bottom: 10px;">Mood & Personality</h4>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <span style="border: 1px solid var(--glass-border); padding: 5px 15px; border-radius: 20px; font-size: 0.9rem;">Playful</span>
+          <span style="border: 1px solid var(--glass-border); padding: 5px 15px; border-radius: 20px; font-size: 0.9rem;">Energetic</span>
+          <span style="border: 1px solid var(--glass-border); padding: 5px 15px; border-radius: 20px; font-size: 0.9rem;">Friendly</span>
+          <span style="border: 1px solid var(--glass-border); padding: 5px 15px; border-radius: 20px; font-size: 0.9rem;">Good with Kids</span>
+        </div>
+
+        <div class="owner-card card">
+          <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="NGO Logo">
+          <div style="flex: 1;">
+            <p style="font-size: 0.8rem; color: var(--light-text); text-transform: uppercase; font-weight: 700;">Listed By NGO</p>
+            <h4 style="margin: 5px 0;">Pawsitive Rescue Mumbai</h4>
+            <p style="color: var(--light-text); font-size: 0.9rem;"><i class="fas fa-map-marker-alt"></i> Bandra, Mumbai</p>
+          </div>
+          <a href="ngo.html" class="btn btn-outline" style="padding: 8px 15px;">View Profile</a>
+        </div>
+
+        <div style="display: flex; gap: 15px;">
+          <button class="btn btn-primary" style="flex: 2; font-size: 1.1rem; padding: 15px;"><i class="fas fa-paw"></i> Adopt Sheru</button>
+          <button class="btn btn-outline" style="flex: 1; font-size: 1.1rem; padding: 15px;"><i class="fas fa-envelope"></i> Message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 20px;">
+            <i class="fas fa-paw"></i> Home<span>4</span>Paws
+          </a>
+          <p style="color: var(--light-text); margin-bottom: 20px;">Your trusted platform for pet adoption and responsible pet marketplace. Find your forever friend today.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pets.html">Browse Pets</a></li>
+            <li><a href="ngo.html">NGO Partners</a></li>
+            <li><a href="sell.html">List a Pet</a></li>
+            <li><a href="login.html">Login/Register</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-links">
+            <li><i class="fas fa-envelope" style="color: var(--primary); margin-right: 10px;"></i> support@home4paws.com</li>
+            <li><i class="fas fa-phone" style="color: var(--primary); margin-right: 10px;"></i> +91 98765 43210</li>
+            <li><i class="fas fa-map-marker-alt" style="color: var(--primary); margin-right: 10px;"></i> 123 Pet Street, Mumbai 400001</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p style="color: var(--light-text); margin-bottom: 15px; font-size: 0.9rem;">Subscribe to get updates on new pets and NGO events.</p>
+          <div style="display: flex; gap: 10px;">
+            <input type="email" placeholder="Email Address" style="padding: 10px; border-radius: 8px; border: 1px solid var(--glass-border); background: var(--bg-color); color: var(--dark-text); flex: 1; outline: none;">
+            <button class="btn btn-primary" style="padding: 10px 15px;"><i class="fas fa-paper-plane"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Home4Paws. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
